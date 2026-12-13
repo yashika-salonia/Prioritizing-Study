@@ -36,12 +36,6 @@ npm run test   # Runs unit tests for Hash Map, Merge Sort, and 0/1 Knapsack DP
 npm run dev    # Starts Vite on http://localhost:3000
 ```
 
-## Deploy to Vercel
-
-1. Push this repository to GitHub.
-2. Import the repository in Vercel (framework preset: **Vite**).
-3. Deploy — no environment variables or backend setup required.
-
 ## Disclaimer
 
 - **Past papers do not guarantee future questions.** Expected marks reflect historical averages from the topic marks you enter, not exam predictions.
