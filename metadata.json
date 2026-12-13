@@ -1,0 +1,6 @@
+{
+  "name": "PYQ Planner",
+  "description": "Add syllabus topics and marks from previous year papers, rank high-weightage topics, and generate an optimal study plan for your remaining hours using Hash Map, Merge Sort, and 0/1 Knapsack DP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
